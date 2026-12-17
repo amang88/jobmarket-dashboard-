@@ -1,4 +1,3 @@
-# jobmarket-dashboard
 
 # AI & ML Job Market Analysis Dashboard
 
