@@ -1,46 +1,34 @@
 # jobmarket-dashboard
 
-AI & ML Job Market Analysis | Power BI
+# AI & ML Job Market Analysis Dashboard
 
-Project Overview
-This project explores the Artificial Intelligence and Machine Learning job market using Power BI. It provides insights into job opportunities, salary distributions, hiring trends, company ratings, remote work opportunities, and in-demand technical skills.
+An interactive Power BI dashboard exploring job opportunities, salaries, hiring trends, company ratings, remote work, and in-demand skills in the AI and machine-learning job market.
 
-Objectives
-Analyze AI and ML job market trends.
-Explore salary variations across experience levels and locations.
-Identify the most in-demand technical skills.
-Analyze company hiring patterns and job distributions.
-Examine remote work opportunities.
+## Dashboard previews
 
-Dashboard Pages
+![Executive Overview](powerbi/screenshots/overview.png)
 
-1. Executive Overview
-Provides an overview of job market statistics, salary metrics, remote opportunities, and monthly hiring trends.
+![Location Insights](powerbi/screenshots/location%20insights.png)
 
-2. Location Insights
-Explores job distributions and salary trends across countries, regions, and cities.
+![Company and Role Insights](powerbi/screenshots/company%20and%20role%20insights.png)
 
-3. Company & Role Insights
-Analyzes hiring companies, job titles, experience levels, and company ratings.
+![Skills and Hiring Insights](powerbi/screenshots/skill%20and%20hiring%20insights.png)
 
-4. Skills & Hiring Insights
-Explores technical skill demand, salary relationships, and experience-level requirements.
+## Dashboard pages
 
-Tools & Technologies:
-Power BI
-DAX
-Data Visualization
-Exploratory Data Analysis (EDA)
-Microsoft Excel
+- **Executive Overview** — Job-market statistics, salary metrics, remote opportunities, and hiring trends.
+- **Location Insights** — Job distributions and salary trends by country, region, and city.
+- **Company & Role Insights** — Hiring companies, job titles, experience levels, and company ratings.
+- **Skills & Hiring Insights** — In-demand technical skills, salary relationships, and experience requirements.
 
-Key Skills Demonstrated:
-Data Analysis
-Dashboard Development
-Business Intelligence
-Data Interpretation
-Analytical Storytelling
+## Files
 
-Project Files:
-Dashboard/ – Power BI dashboard.
-Dataset/ – Source dataset (if redistribution is permitted).
-Screenshots/ – Dashboard previews.
+- [Power BI report](powerbi/dashboard/Jobmarket.pbix)
+- Source CSV files: `powerbi/dataset/`
+- Dashboard screenshots: `powerbi/screenshots/`
+
+GitHub does not display `.pbix` reports interactively. Download the report and open it with Power BI Desktop to explore it. When refreshing on another computer, update the data-source paths to the CSV files in `powerbi/dataset/`.
+
+## Tools
+
+Power BI · DAX · Microsoft Excel · Data visualization · Exploratory data analysis
